@@ -1,0 +1,12 @@
+rs220/
+input-csv/
+rs226_recurrent_new_genomes.csv
+rs226_new_genomes_by_sample.csv
+*.fmg.g*.csv
+*.bam
+*.fastq
+*.fq
+*.tmp
+__pycache__/
+.ipynb_checkpoints/
+
